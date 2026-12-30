@@ -1,4 +1,4 @@
-# Petar Marinović
+# Petar Marinovic
 
 I'm a Computer Science master's student at the University of Zagreb,
 Faculty of Electrical Engineering and Computing (FER).
